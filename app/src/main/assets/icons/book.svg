@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80" stroke-linejoin="round" stroke-linecap="round">
+<defs><linearGradient id="cover" x1="0%" x2="30%" y1="0%" y2="100%"><stop offset="0%" stop-color="#cb9bff"/>
+<stop offset="50%" stop-color="#a467ff"/>
+<stop offset="100%" stop-color="#7c3ceb"/>
+</linearGradient><linearGradient id="spine" x1="0%" x2="30%" y1="0%" y2="100%"><stop offset="0%" stop-color="#ae74ff"/>
+<stop offset="50%" stop-color="#8741ee"/>
+<stop offset="100%" stop-color="#5725c7"/>
+</linearGradient><linearGradient id="page" x1="0%" x2="0%" y1="0%" y2="100%"><stop offset="0%" stop-color="#fff"/>
+<stop offset="50%" stop-color="#fff1dc"/>
+<stop offset="100%" stop-color="#ffc482"/>
+</linearGradient><linearGradient id="mark" x1="0%" x2="0%" y1="0%" y2="100%"><stop offset="0%" stop-color="#ff8e69"/>
+<stop offset="100%" stop-color="#ff3644"/>
+</linearGradient></defs>
+<g transform="rotate(-9 40 40)"><g transform="translate(0 2.6)"><path d="M13 16Q13 7 23 7H61Q67 7 67 13V65Q67 72 61 72H23Q13 72 13 63Z" fill="#173b68" opacity="0.26"/>
+</g><path d="M13 16Q13 7 23 7H61Q67 7 67 13V65Q67 72 61 72H23Q13 72 13 63Z" fill="url(#spine)" stroke="#4f279d" stroke-width="3"/>
+<path d="M23 54H64V68H23C13 68 13 54 23 54" fill="url(#page)" stroke="#4f279d" stroke-width="2.3"/>
+<path d="M25 62H63" fill="none" stroke="#eda458" stroke-width="1.9"/>
+<path d="M43 54H55V74L49 70L43 74Z" fill="url(#mark)" stroke="#c41b37" stroke-width="2.2"/>
+<path d="M13 60V16Q13 7 24 7H62Q67 7 67 13V50Q67 56 62 56H23Q16 56 13 60" fill="url(#cover)" stroke="#4f279d" stroke-width="2.7"/>
+<path d="M15 55V17Q15 9 25 9V54Q19 54 15 55" fill="url(#spine)"/>
+<path d="M25 10V54" fill="none" stroke="#7540d0" stroke-width="2.1"/>
+<path d="M17 28V17Q17 11 23 11" fill="none" stroke="#e8d6ff" stroke-width="3.1"/>
+<path d="M31 11H56" fill="none" stroke="#eedbff" stroke-width="2.3"/>
+<path d="M32 24Q38 21 45 25Q52 21 59 24V41Q52 38 45 42Q38 38 32 41Z" fill="#fff7ce" stroke="#7031c8" stroke-width="2.2"/>
+<path d="M45 25V41" fill="none" stroke="#d4b3fb" stroke-width="2.2"/>
+</g>
+</svg>

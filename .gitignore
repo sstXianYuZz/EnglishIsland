@@ -1,0 +1,17 @@
+.gradle/
+.idea/
+**/build/
+local.properties
+.signing/
+*.jks
+*.keystore
+*.p12
+keystore.properties
+art/
+*.iml
+.DS_Store
+*.apk
+*.aab
+
+# 未启用的备用语音保留在本机。
+/app/src/main/assets/voice/again.m4a

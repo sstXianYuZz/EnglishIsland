@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" stroke-linejoin="round" stroke-linecap="round">
+<defs><linearGradient id="berry0" x1="0%" x2="32%" y1="0%" y2="100%"><stop offset="0%" stop-color="#ebb4ff"/>
+<stop offset="50%" stop-color="#b477ec"/>
+<stop offset="100%" stop-color="#9752d2"/>
+</linearGradient><linearGradient id="berry1" x1="0%" x2="45%" y1="0%" y2="100%"><stop offset="0%" stop-color="#d699ff"/>
+<stop offset="50%" stop-color="#985de0"/>
+<stop offset="100%" stop-color="#743eb5"/>
+</linearGradient><linearGradient id="leaf" x1="0%" x2="34%" y1="0%" y2="100%"><stop offset="0%" stop-color="#bfea57"/>
+<stop offset="100%" stop-color="#54ba59"/>
+</linearGradient></defs>
+<ellipse cx="80" cy="141" rx="47" ry="6" fill="#4ca7b9" opacity="0.14"/>
+<g transform="translate(19 90) scale(0.82)"><path d="M-1-6Q0-10 1-6Q2-1 6-1Q10 0 6 1Q2 2 1 6Q0 10-1 6Q-2 2-6 1Q-10 0-6-1Q-2-2-1-6" fill="#65d5be"/>
+</g><g transform="translate(130 116) scale(0.87)"><path d="M-1-6Q0-10 1-6Q2-1 6-1Q10 0 6 1Q2 2 1 6Q0 10-1 6Q-2 2-6 1Q-10 0-6-1Q-2-2-1-6" fill="#ffbe41"/>
+</g><circle cx="139" cy="104" r="2.5" fill="#ffd269"/>
+<path d="M82 54Q87 20 68 13" fill="none" stroke="#79442f" stroke-width="9"/>
+<path d="M82 54Q87 20 68 13" fill="none" stroke="#bd7541" stroke-width="3"/>
+<path d="M85 48Q61 20 48 27C34 33 48 45 53 34" fill="none" stroke="#347448" stroke-width="3.1"/>
+<g transform="translate(82 34) scale(1.18 1.1)"><path d="M0 0Q2-27 37-23Q35 4 0 0" fill="url(#leaf)" stroke="#347448" stroke-width="3.2"/>
+<path d="M1 0Q10-10 23-15" fill="none" stroke="#347448" stroke-width="2.6"/>
+</g><circle cx="81" cy="125" r="18.7" fill="url(#berry1)" stroke="#693c9b" stroke-width="3.3"/>
+<ellipse cx="75" cy="118" rx="3" ry="5" fill="#f7ceff" transform="rotate(39 75 118)"/>
+<circle cx="72" cy="125" r="1.6" fill="#ffebff"/>
+<circle cx="66" cy="99" r="18.7" fill="url(#berry1)" stroke="#693c9b" stroke-width="3.3"/>
+<ellipse cx="60" cy="92" rx="3" ry="5" fill="#f7ceff" transform="rotate(39 60 92)"/>
+<circle cx="57" cy="99" r="1.6" fill="#ffebff"/>
+<circle cx="98" cy="99" r="18.7" fill="url(#berry0)" stroke="#693c9b" stroke-width="3.3"/>
+<ellipse cx="92" cy="92" rx="3" ry="5" fill="#f7ceff" transform="rotate(39 92 92)"/>
+<circle cx="89" cy="99" r="1.6" fill="#ffebff"/>
+<circle cx="49" cy="76" r="18.7" fill="url(#berry0)" stroke="#693c9b" stroke-width="3.3"/>
+<ellipse cx="43" cy="69" rx="3" ry="5" fill="#f7ceff" transform="rotate(39 43 69)"/>
+<circle cx="40" cy="76" r="1.6" fill="#ffebff"/>
+<circle cx="114" cy="76" r="18.7" fill="url(#berry1)" stroke="#693c9b" stroke-width="3.3"/>
+<ellipse cx="108" cy="69" rx="3" ry="5" fill="#f7ceff" transform="rotate(39 108 69)"/>
+<circle cx="105" cy="76" r="1.6" fill="#ffebff"/>
+<circle cx="40" cy="53" r="18.7" fill="url(#berry0)" stroke="#693c9b" stroke-width="3.3"/>
+<ellipse cx="34" cy="46" rx="3" ry="5" fill="#f7ceff" transform="rotate(39 34 46)"/>
+<circle cx="31" cy="53" r="1.6" fill="#ffebff"/>
+<circle cx="124" cy="52" r="18.7" fill="url(#berry0)" stroke="#693c9b" stroke-width="3.3"/>
+<ellipse cx="118" cy="45" rx="3" ry="5" fill="#f7ceff" transform="rotate(39 118 45)"/>
+<circle cx="115" cy="52" r="1.6" fill="#ffebff"/>
+<circle cx="80" cy="56" r="18.7" fill="url(#berry1)" stroke="#693c9b" stroke-width="3.3"/>
+<ellipse cx="74" cy="49" rx="3" ry="5" fill="#f7ceff" transform="rotate(39 74 49)"/>
+<circle cx="71" cy="56" r="1.6" fill="#ffebff"/>
+<circle cx="61" cy="80" r="18.7" fill="url(#berry1)" stroke="#693c9b" stroke-width="3.3"/>
+<ellipse cx="55" cy="73" rx="3" ry="5" fill="#f7ceff" transform="rotate(39 55 73)"/>
+<circle cx="52" cy="80" r="1.6" fill="#ffebff"/>
+<circle cx="102" cy="80" r="18.7" fill="url(#berry0)" stroke="#693c9b" stroke-width="3.3"/>
+<ellipse cx="96" cy="73" rx="3" ry="5" fill="#f7ceff" transform="rotate(39 96 73)"/>
+<circle cx="93" cy="80" r="1.6" fill="#ffebff"/>
+<circle cx="81" cy="99" r="18.7" fill="url(#berry0)" stroke="#693c9b" stroke-width="3.3"/>
+<ellipse cx="75" cy="92" rx="3" ry="5" fill="#f7ceff" transform="rotate(39 75 92)"/>
+<circle cx="72" cy="99" r="1.6" fill="#ffebff"/>
+<circle cx="63" cy="54" r="18.7" fill="url(#berry0)" stroke="#693c9b" stroke-width="3.3"/>
+<ellipse cx="57" cy="47" rx="3" ry="5" fill="#f7ceff" transform="rotate(39 57 47)"/>
+<circle cx="54" cy="54" r="1.6" fill="#ffebff"/>
+<circle cx="99" cy="55" r="18.7" fill="url(#berry1)" stroke="#693c9b" stroke-width="3.3"/>
+<ellipse cx="93" cy="48" rx="3" ry="5" fill="#f7ceff" transform="rotate(39 93 48)"/>
+<circle cx="90" cy="55" r="1.6" fill="#ffebff"/>
+</svg>

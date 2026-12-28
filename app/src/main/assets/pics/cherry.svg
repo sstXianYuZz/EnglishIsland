@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" stroke-linejoin="round" stroke-linecap="round">
+<defs><linearGradient id="skin" x1="0%" x2="44%" y1="0%" y2="100%"><stop offset="0%" stop-color="#ff8a76"/>
+<stop offset="50%" stop-color="#f43e53"/>
+<stop offset="100%" stop-color="#c81648"/>
+</linearGradient><linearGradient id="leaf" x1="0%" x2="34%" y1="0%" y2="100%"><stop offset="0%" stop-color="#bfea57"/>
+<stop offset="100%" stop-color="#54ba59"/>
+</linearGradient></defs>
+<ellipse cx="80" cy="141" rx="47" ry="6" fill="#4ca7b9" opacity="0.14"/>
+<g transform="translate(14 62) scale(0.8)"><path d="M-1-6Q0-10 1-6Q2-1 6-1Q10 0 6 1Q2 2 1 6Q0 10-1 6Q-2 2-6 1Q-10 0-6-1Q-2-2-1-6" fill="#60d3bc"/>
+</g><g transform="translate(130 65) scale(0.78)"><path d="M-1-6Q0-10 1-6Q2-1 6-1Q10 0 6 1Q2 2 1 6Q0 10-1 6Q-2 2-6 1Q-10 0-6-1Q-2-2-1-6" fill="#ffbe41"/>
+</g><circle cx="142" cy="72" r="2.3" fill="#ffc964"/>
+<path d="M48 81C79 59 76 30 74 21Q82 16 86 20Q78 56 114 88" fill="none" stroke="#428549" stroke-width="7.6"/>
+<path d="M48 81C79 59 76 30 74 21Q82 16 86 20Q78 56 114 88" fill="none" stroke="#9bc840" stroke-width="2.6"/>
+<g transform="translate(76 25) scale(-1 1) rotate(54) scale(1.19)"><path d="M0 0Q2-27 37-23Q35 4 0 0" fill="url(#leaf)" stroke="#347448" stroke-width="3.2"/>
+<path d="M1 0Q10-10 23-15" fill="none" stroke="#347448" stroke-width="2.6"/>
+</g><g transform="translate(84 27) rotate(50) scale(1.34 1.15)"><path d="M0 0Q2-27 37-23Q35 4 0 0" fill="url(#leaf)" stroke="#347448" stroke-width="3.2"/>
+<path d="M1 0Q10-10 23-15" fill="none" stroke="#347448" stroke-width="2.6"/>
+</g><path d="M50 77C18 57 3 110 37 128Q67 141 83 106C92 83 69 65 50 77Z" fill="url(#skin)" stroke="#ac2442" stroke-width="3.6"/>
+<path d="M107 84C82 64 58 99 79 127Q98 152 130 129C158 103 137 71 107 84Z" fill="url(#skin)" stroke="#ac2442" stroke-width="3.6"/>
+<path d="M44 78Q52 84 58 78M101 85Q108 92 115 86" fill="none" stroke="#b21c41" stroke-width="3.1"/>
+<ellipse cx="34" cy="90" rx="4.2" ry="7.6" fill="#fff" opacity="0.8" transform="rotate(34 34 90)"/>
+<circle cx="31" cy="101" r="2.2" fill="#fff" opacity="0.8"/>
+<ellipse cx="90" cy="97" rx="4.2" ry="7.6" fill="#fff" opacity="0.8" transform="rotate(34 90 97)"/>
+<circle cx="87" cy="108" r="2.2" fill="#fff" opacity="0.8"/>
+</svg>

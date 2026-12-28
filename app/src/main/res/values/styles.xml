@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">英语欢乐岛</string>
+    <string name="export_title">英语欢乐岛-学习记录.json</string>
+    <string name="saved">学习记录已导出</string>
+    <string name="save_error">保存未完成，请检查可用空间或选择其他位置。</string>
+    <style name="IslandBase" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">#119AF8</item>
+        <item name="android:statusBarColor">#119AF8</item>
+        <item name="android:navigationBarColor">#17416B</item>
+        <item name="android:colorAccent">#0CAFA4</item>
+    </style>
+    <style name="Island" parent="IslandBase" />
+</resources>

@@ -1,0 +1,34 @@
+apply plugin: 'com.android.application'
+
+def keyPasswordFile = rootProject.file('.signing/password')
+
+android {
+    namespace 'cn.joyisland.english'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'cn.joyisland.english'
+        minSdk 26
+        targetSdk 35
+        versionCode 1
+        versionName "1.0.0"
+    }
+    signingConfigs {
+        island {
+            storeFile rootProject.file('.signing/island.p12')
+            storePassword keyPasswordFile.exists() ? keyPasswordFile.text.trim() : null
+            keyAlias 'island'
+            keyPassword storePassword
+            storeType 'pkcs12'
+        }
+    }
+    buildTypes {
+        release {
+            isDefault = true
+            signingConfig signingConfigs.island
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}

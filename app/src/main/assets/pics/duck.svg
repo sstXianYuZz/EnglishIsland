@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" stroke-linejoin="round" stroke-linecap="round">
+<defs><linearGradient id="feather" x1="0%" x2="0%" y1="0%" y2="100%"><stop offset="0%" stop-color="#fff782"/>
+<stop offset="50%" stop-color="#ffe144"/>
+<stop offset="100%" stop-color="#ffb839"/>
+</linearGradient><linearGradient id="beak" x1="0%" x2="0%" y1="0%" y2="100%"><stop offset="0%" stop-color="#ffae43"/>
+<stop offset="100%" stop-color="#ff8230"/>
+</linearGradient></defs>
+<ellipse cx="80" cy="141" rx="47" ry="6" fill="#4ca7b9" opacity="0.14"/>
+<g transform="translate(137 40) scale(0.83)"><path d="M-1-6Q0-10 1-6Q2-1 6-1Q10 0 6 1Q2 2 1 6Q0 10-1 6Q-2 2-6 1Q-10 0-6-1Q-2-2-1-6" fill="#66d6bb"/>
+</g><g transform="translate(14 53) scale(0.72)"><path d="M-1-6Q0-10 1-6Q2-1 6-1Q10 0 6 1Q2 2 1 6Q0 10-1 6Q-2 2-6 1Q-10 0-6-1Q-2-2-1-6" fill="#ffbe41"/>
+</g><circle cx="147" cy="51" r="2.6" fill="#91e8d4"/>
+<path d="M27 76C26 51 45 35 63 32C51 19 62 13 77 27C82 11 102 14 95 30Q116 17 111 37C140 49 143 81 123 97L143 86Q153 82 148 103C141 132 111 141 77 141C34 141 18 119 26 98Q19 87 27 76" fill="url(#feather)" stroke="#ae5c2d" stroke-width="3.6"/>
+<path d="M26 107Q26 94 49 100Q107 111 111 136C72 146 28 132 26 107" fill="#fff6bd"/>
+<path d="M79 112Q86 104 96 103Q107 103 114 96C123 104 108 127 89 126Q74 125 79 112" fill="url(#feather)" stroke="#c97629" stroke-width="3"/>
+<path d="M91 114Q99 115 104 109" fill="none" stroke="#eba232" stroke-width="2.5"/>
+<ellipse cx="48" cy="70" rx="6.4" ry="8" fill="#2a2942"/>
+<circle cx="46.4" cy="67" r="2.048" fill="#fff"/>
+<circle cx="49.9" cy="72.2" r="1.024" fill="#958fab"/>
+<ellipse cx="99" cy="70" rx="6.4" ry="8" fill="#2a2942"/>
+<circle cx="97.4" cy="67" r="2.048" fill="#fff"/>
+<circle cx="100.9" cy="72.2" r="1.024" fill="#958fab"/>
+<ellipse cx="40" cy="84" rx="8" ry="4.5" fill="#ff9080"/>
+<ellipse cx="106" cy="84" rx="8" ry="4.5" fill="#ff9080"/>
+<path d="M50 84C60 78 65 80 71 81Q85 83 82 91C79 99 54 101 46 91Q42 86 50 84" fill="url(#beak)" stroke="#ae5c2d" stroke-width="3"/>
+<path d="M48 90Q56 91 65 89" fill="none" stroke="#ae5c2d" stroke-width="2.2"/>
+<path d="M42 53Q47 47 53 45" fill="none" stroke="#fff" stroke-width="5" opacity="0.88"/>
+<circle cx="38" cy="61" r="2.6" fill="#fff" opacity="0.8"/>
+</svg>

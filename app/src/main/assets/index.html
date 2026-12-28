@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self' file:; script-src 'self' file:; style-src 'self' file: 'unsafe-inline'; connect-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>英语欢乐岛</title>
+  <link rel="stylesheet" href="island.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preload" href="island.jpg" as="image">
+</head>
+<body>
+  <main id="game"><div class="splash"><img src="logo.png" alt="英语欢乐岛"><p>小岛准备中…</p></div></main>
+  <div id="overlay"></div>
+  <div id="toast" role="status"></div>
+  <div id="fx" aria-hidden="true"></div>
+  <script src="words.js"></script>
+  <script src="data.js"></script>
+  <script src="ui.js"></script>
+  <script src="play.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

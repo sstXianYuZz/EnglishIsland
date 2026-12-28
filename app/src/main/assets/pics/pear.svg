@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" stroke-linejoin="round" stroke-linecap="round">
+<defs><linearGradient id="skin" x1="0%" x2="25%" y1="0%" y2="100%"><stop offset="0%" stop-color="#d1ee66"/>
+<stop offset="50%" stop-color="#afe143"/>
+<stop offset="100%" stop-color="#81c93d"/>
+</linearGradient><linearGradient id="leaf" x1="0%" x2="34%" y1="0%" y2="100%"><stop offset="0%" stop-color="#bfea57"/>
+<stop offset="100%" stop-color="#54ba59"/>
+</linearGradient></defs>
+<ellipse cx="80" cy="141" rx="47" ry="6" fill="#4ca7b9" opacity="0.14"/>
+<g transform="translate(126 43) scale(0.94)"><path d="M-1-6Q0-10 1-6Q2-1 6-1Q10 0 6 1Q2 2 1 6Q0 10-1 6Q-2 2-6 1Q-10 0-6-1Q-2-2-1-6" fill="#ffbe41"/>
+</g><g transform="translate(17 93) scale(0.76)"><path d="M-1-6Q0-10 1-6Q2-1 6-1Q10 0 6 1Q2 2 1 6Q0 10-1 6Q-2 2-6 1Q-10 0-6-1Q-2-2-1-6" fill="#67d4ca"/>
+</g><circle cx="21" cy="82" r="2.5" fill="#77e7d4"/>
+<path d="M58 49C60 24 100 24 102 49C104 72 132 80 132 106C132 154 28 154 28 106C28 80 56 72 58 49" fill="url(#skin)" stroke="#4e8b34" stroke-width="3.6"/>
+<path d="M35 117Q58 138 97 126Q132 113 121 86C155 141 52 155 35 117" fill="#57ad42" opacity="0.62"/>
+<g transform="translate(79 35) scale(-1 1) rotate(-3) scale(1.1)"><path d="M0 0Q2-27 37-23Q35 4 0 0" fill="url(#leaf)" stroke="#347448" stroke-width="3.2"/>
+<path d="M1 0Q10-10 23-15" fill="none" stroke="#347448" stroke-width="2.6"/>
+</g><path d="M80 36Q79 17 91 10" fill="none" stroke="#79442f" stroke-width="9"/>
+<path d="M80 36Q79 17 91 10" fill="none" stroke="#bd7541" stroke-width="3"/>
+<ellipse cx="48" cy="94" rx="5.5" ry="11.5" fill="#fff" opacity="0.76" transform="rotate(31 48 94)"/>
+<circle cx="44" cy="110" r="2.6" fill="#fff" opacity="0.67"/>
+<circle cx="66" cy="62" r="3" fill="#f1ffb0"/>
+<path d="M69 53Q70 48 74 46" fill="none" stroke="#efffa3" stroke-width="4"/>
+<circle cx="107" cy="98" r="1.7" fill="#75a839"/>
+<circle cx="111" cy="106" r="1.7" fill="#75a839"/>
+<circle cx="101" cy="104" r="1.7" fill="#75a839"/>
+<circle cx="94" cy="114" r="1.7" fill="#75a839"/>
+<circle cx="55" cy="120" r="1.7" fill="#75a839"/>
+<circle cx="66" cy="115" r="1.7" fill="#75a839"/>
+</svg>
